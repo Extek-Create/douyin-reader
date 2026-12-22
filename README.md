@@ -53,7 +53,7 @@ report.summary + report.evidenceStats + report.note（可贴进笔记的 Markdow
 步骤：
 
 ```powershell
-git clone https://github.com/mm-lm180/douyin-reader.git
+git clone https://github.com/<your-account>/douyin-reader.git
 cd douyin-reader
 
 # 1. 建本地识别引擎虚拟环境（Windows；GPU 用户加 -Cuda -Dml）
