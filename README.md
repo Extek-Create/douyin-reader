@@ -2,7 +2,7 @@
 
 > 给一条抖音分享链接，还你一份**每条结论都能点回原片**的结构化报告；临时视频、音频、帧文件用完即删。
 
-一个 [DeepSeek Harness](https://github.com/deepseek-ai) 宿主插件（Agent 工具 `douyin_analyze`）。
+一个 DeepSeek Harness 宿主插件（Agent 工具 `douyin_analyze`）。
 它面向「视频里在讲一个软件 / 工具 / 流程」的场景：自动下载 → 抽帧 → OCR 画面文字 → 本地语音转写 → 多模态画面语义 → 结构化总结（主题 / 重点 / 工具 / 参数 / 复现步骤），并给每条结论挂上 **时间戳 · 帧号 · 来源** 与本地回查结论 ✅ / ⚠️ / ❌。
 
 ## 亮点
@@ -45,7 +45,7 @@ report.summary + report.evidenceStats + report.note（可贴进笔记的 Markdow
 
 前置依赖：
 
-- [DeepSeek Harness](https://github.com/deepseek-ai)（`engines.dsh` 要求 `>=0.3.0-rc.3 <0.4.0`）
+- DeepSeek Harness（`engines.dsh` 要求 `>=0.3.0-rc.3 <0.4.0`）
 - Node.js 18+（用到内置 `fetch` 与 `AbortSignal.timeout`）
 - `ffmpeg` 与 `ffprobe` 在 `PATH` 中
 - Python 3.10+（仅用于本地 OCR / 语音转写）
@@ -53,7 +53,7 @@ report.summary + report.evidenceStats + report.note（可贴进笔记的 Markdow
 步骤：
 
 ```powershell
-git clone https://github.com/<you>/douyin-reader.git
+git clone https://github.com/mm-lm180/douyin-reader.git
 cd douyin-reader
 
 # 1. 建本地识别引擎虚拟环境（Windows；GPU 用户加 -Cuda -Dml）
