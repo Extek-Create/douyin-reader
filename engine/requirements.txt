@@ -1,0 +1,15 @@
+# 本地识别引擎依赖。CPU 用户装前四行即可；GPU 用户再装可选段。
+rapidocr-onnxruntime>=1.3.24
+onnxruntime>=1.17.0
+faster-whisper>=1.0.3
+numpy>=1.26
+PyYAML>=6.0
+
+# --- 可选：CUDA 语音转写（ctranslate2 需要这些 DLL）---
+# nvidia-cublas-cu12
+# nvidia-cudnn-cu12
+# nvidia-cuda-runtime-cu12
+# nvidia-cuda-nvrtc-cu12
+
+# --- 可选：DirectML OCR（RTX 消费卡比 CPU 快约 4 倍）---
+# onnxruntime-directml>=1.17.0

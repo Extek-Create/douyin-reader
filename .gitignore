@@ -1,0 +1,9 @@
+node_modules/
+engine/.venv/
+engine/models/
+engine/__pycache__/
+*.pyc
+*.log
+tmp/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "抖音临时读取器",
+    "description": "解析抖音分享链接，临时读取公开视频并在完成后删除临时文件。",
+    "detail": "docs/DETAIL.md"
+  }
+}

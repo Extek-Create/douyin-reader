@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Douyin temporary reader",
+    "description": "Parses a Douyin share link, reads public media temporarily, and deletes temporary files after completion.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,4 @@
+- insert:
+    - id: douyin-reader
+      name: '@local/douyin-reader'
+      config: {}
